@@ -1,17 +1,13 @@
 name: py-unit-tests
 
-on:
-  push:
-    branches: [ "main", "master" ]
-  pull_request:
-    branches: [ "main", "master" ]
+on: push
 
 permissions:
   contents: read
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -49,4 +45,3 @@ jobs:
         working-directory: py-radiate
         run: |
           pytest tests --import-mode=importlib
-          

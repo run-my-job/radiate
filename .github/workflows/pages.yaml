@@ -1,13 +1,10 @@
 name: pages.yaml
-on:
-  push:
-    branches:
-      - master
+on: push
 permissions:
   contents: write
 jobs:
-  deploy: 
-    runs-on: ubuntu-latest
+  deploy:
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v3
       - uses: actions/setup-python@v4
